@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: arun-mcp
+  main:
+    web-application-type: servlet
+    banner-mode: log
+  ai:
+    mcp:
+      server:
+        protocol: STREAMABLE
+        type: SYNC
+        name: arun-info-mcp
+        version: 0.0.1
+        enabled: true
+        instructions: "This streamable server provides real-time notifications"
+        resource-change-notification: true
+        tool-change-notification: true
+        prompt-change-notification: true
+        streamable-http:
+          mcp-endpoint: /api/mcp
+          keep-alive-interval: 30s
+
+server:
+  port: 8080
+
+logging:
+  level:
+    demo.project: INFO
+    org.springframework.ai: INFO

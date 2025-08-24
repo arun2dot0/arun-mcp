@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: arun-mcp
+  main:
+    web-application-type: servlet
+    banner-mode: log
+  ai:
+    mcp:
+      server:
+        stdio: false
+        type: sync
+        name: arun-info-mcp
+        version: 0.0.1
+        enabled: true
+        instructions: "This server provides public and professional informatino about Arun Selvamani"
+
+server:
+  port: 8080
+
+logging:
+  level:
+    demo.project: INFO
+    org.springframework.ai: INFO
